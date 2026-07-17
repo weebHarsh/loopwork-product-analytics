@@ -1,0 +1,98 @@
+-- Loopwork — Power BI DAX measure set (copy-paste ready)
+-- Model prerequisite: Calendar date table marked as date table,
+-- related Calendar[Date] -> monthly_account_metrics[MonthStart].
+-- All measures live in a dedicated "_Measures" table.
+
+Total MRR = SUM(monthly_account_metrics[mrr])
+
+Active Accounts =
+CALCULATE(
+    DISTINCTCOUNT(monthly_account_metrics[account_id]),
+    monthly_account_metrics[is_active] = 1
+)
+
+Activation Rate =
+DIVIDE(SUM(users[is_activated]), COUNTROWS(users))
+
+Activation Rate 7d =
+DIVIDE(
+    CALCULATE(COUNTROWS(users), users[activated_within_7d] = 1),
+    COUNTROWS(users)
+)
+
+MRR Prior Month =
+CALCULATE([Total MRR], DATEADD('Calendar'[Date], -1, MONTH))
+
+MRR MoM Growth % =
+DIVIDE([Total MRR] - [MRR Prior Month], [MRR Prior Month])
+
+NRR % = DIVIDE([Total MRR], [MRR Prior Month])
+
+Churned Accounts =
+CALCULATE(
+    DISTINCTCOUNT(subscriptions[account_id]),
+    subscriptions[status] = "churned"
+)
+
+-- Lifetime logo churn: churned accounts / all accounts.
+-- Validated value on the canonical dataset: 41.7%.
+-- (Alternates: 36.8% within-12mo-of-signup; 46.4% cohort-eligible 12-mo; 41.2% trailing-12-mo.)
+Logo Churn Rate (Lifetime) =
+DIVIDE([Churned Accounts], DISTINCTCOUNT(accounts[account_id]))
+
+Gross MRR Churn =
+CALCULATE(
+    SUM(subscriptions[mrr]),
+    subscriptions[status] = "churned",
+    USERELATIONSHIP('Calendar'[Date], subscriptions[end_date])
+)
+
+New Business MRR =
+CALCULATE(SUM(subscriptions[mrr]), subscriptions[movement] = "new")
+
+Expansion MRR =
+CALCULATE(SUM(subscriptions[mrr]), subscriptions[movement] = "expansion")
+
+Contraction MRR =
+CALCULATE(SUM(subscriptions[mrr]), subscriptions[movement] = "contraction") * -1
+
+Churned MRR =
+CALCULATE(SUM(subscriptions[mrr]), subscriptions[movement] = "churn") * -1
+
+Features Adopted =
+DISTINCTCOUNT(feature_usage_monthly[feature])
+-- use with accounts[account_id] on rows for per-account feature breadth
+
+Feature Breadth (per account) =
+CALCULATE(DISTINCTCOUNT(feature_usage_monthly[feature]),
+          ALLEXCEPT(accounts, accounts[account_id]))
+
+Avg CSAT = AVERAGE(support_tickets[csat_score])
+
+Tickets per Account =
+DIVIDE(COUNTROWS(support_tickets), DISTINCTCOUNT(accounts[account_id]))
+
+Health Score =
+-- Composite used by the watchlist page (mirrors sql Q10):
+-- weights: activity 40%, feature breadth 30%, support experience 30%
+VAR Activity  = DIVIDE([Active Months], [Tenure Months])
+VAR Breadth   = DIVIDE([Feature Breadth (per account)], 6)
+VAR Support   = DIVIDE(COALESCE([Avg CSAT], 3), 5)
+RETURN Activity * 0.4 + Breadth * 0.3 + Support * 0.3
+
+Active Months =
+CALCULATE(DISTINCTCOUNT(monthly_account_metrics[month]),
+          monthly_account_metrics[is_active] = 1)
+
+Tenure Months =
+DATEDIFF(MIN(accounts[signup_date]), MAX(monthly_account_metrics[MonthStart]), MONTH) + 1
+
+Retention % (cohort) =
+-- For the cohort matrix: cohort_month on rows, tenure on columns.
+-- Simplest robust path: import tableau/extracts/q03_cohort_retention_matrix*.csv
+-- and put retention_pct directly in the matrix values (SQL-first pattern).
+DIVIDE(
+    DISTINCTCOUNT(monthly_account_metrics[account_id]),
+    CALCULATE(DISTINCTCOUNT(monthly_account_metrics[account_id]),
+              FILTER(ALL('Calendar'), 'Calendar'[Date] = MIN(accounts[signup_date])))
+)

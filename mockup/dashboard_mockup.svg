@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1400" height="1000" fill="#0f1523"/>
+<text x="40" y="46" fill="#e8edf6" font-size="26" font-weight="700">Loopwork · Product Analytics Dashboard</text>
+<text x="40" y="72" fill="#8a97b1" font-size="15">B2B SaaS · Growth, Retention &amp; Product Engagement · Jul 2024 – Jun 2026 (data as of Jun 2026)</text>
+<text x="1360" y="46" fill="#8a97b1" font-size="13" text-anchor="end">Filters:  Plan ▾   Segment ▾   Region ▾   Month ▾</text>
+<rect x="40" y="96" width="310" height="104" rx="12" fill="#1a2234"/>
+<text x="62" y="130" fill="#8a97b1" font-size="14">Monthly Recurring Revenue</text>
+<text x="62" y="170" fill="#e8edf6" font-size="34" font-weight="700">$374.1K</text>
+<text x="62" y="192" fill="#39c07a" font-size="14">▲ 5.8% MoM  ·  NRR 105.8%</text>
+<rect x="370" y="96" width="310" height="104" rx="12" fill="#1a2234"/>
+<text x="392" y="130" fill="#8a97b1" font-size="14">Active Accounts</text>
+<text x="392" y="170" fill="#e8edf6" font-size="34" font-weight="700">875</text>
+<text x="392" y="192" fill="#39c07a" font-size="14">▲ from 843 last month</text>
+<rect x="700" y="96" width="310" height="104" rx="12" fill="#1a2234"/>
+<text x="722" y="130" fill="#8a97b1" font-size="14">User Activation Rate</text>
+<text x="722" y="170" fill="#e8edf6" font-size="34" font-weight="700">69.5%</text>
+<text x="722" y="192" fill="#f2b544" font-size="14">aha within 14 days</text>
+<rect x="1030" y="96" width="310" height="104" rx="12" fill="#1a2234"/>
+<text x="1052" y="130" fill="#8a97b1" font-size="14">12-mo Logo Churn</text>
+<text x="1052" y="170" fill="#e8edf6" font-size="34" font-weight="700">41.7%</text>
+<text x="1052" y="192" fill="#e5556b" font-size="14">cohort-weighted · Free drives it</text>
+<rect x="1030" y="96" width="330" height="104" rx="12" fill="#1a2234"/><text x="1052" y="130" fill="#8a97b1" font-size="14">12-mo Logo Churn</text><text x="1052" y="170" fill="#e8edf6" font-size="34" font-weight="700">41.7%</text><text x="1052" y="192" fill="#e5556b" font-size="14">cohort-weighted · Free drives it</text>
+<rect x="40" y="232" width="660" height="300" rx="12" fill="#1a2234"/>
+<text x="62" y="264" fill="#e8edf6" font-size="17" font-weight="600">MRR Trend &amp; Active Accounts (last 12 months)</text>
+<line x1="80" y1="302" x2="660" y2="302" stroke="#2a3550" stroke-width="1"/>
+<text x="72" y="306" fill="#8a97b1" font-size="11" text-anchor="end">$393K</text>
+<line x1="80" y1="344" x2="660" y2="344" stroke="#2a3550" stroke-width="1"/>
+<text x="72" y="348" fill="#8a97b1" font-size="11" text-anchor="end">$295K</text>
+<line x1="80" y1="387" x2="660" y2="387" stroke="#2a3550" stroke-width="1"/>
+<text x="72" y="391" fill="#8a97b1" font-size="11" text-anchor="end">$196K</text>
+<line x1="80" y1="430" x2="660" y2="430" stroke="#2a3550" stroke-width="1"/>
+<text x="72" y="434" fill="#8a97b1" font-size="11" text-anchor="end">$98K</text>
+<line x1="80" y1="472" x2="660" y2="472" stroke="#2a3550" stroke-width="1"/>
+<text x="72" y="476" fill="#8a97b1" font-size="11" text-anchor="end">$0K</text>
+<path d="M 80 472 L 80 413 L 133 403 L 185 393 L 238 389 L 291 383 L 344 374 L 396 366 L 449 356 L 502 336 L 555 329 L 607 319 L 660 310 L 660 472 Z" fill="#4f8cff" opacity="0.14"/>
+<polyline points="80,413 133,403 185,393 238,389 291,383 344,374 396,366 449,356 502,336 555,329 607,319 660,310" fill="none" stroke="#4f8cff" stroke-width="3"/>
+<circle cx="80" cy="413" r="3.5" fill="#4f8cff"/>
+<text x="80" y="494" fill="#8a97b1" font-size="10" text-anchor="middle">25-07</text>
+<circle cx="133" cy="403" r="3.5" fill="#4f8cff"/>
+<circle cx="185" cy="393" r="3.5" fill="#4f8cff"/>
+<text x="185" y="494" fill="#8a97b1" font-size="10" text-anchor="middle">25-09</text>
+<circle cx="238" cy="389" r="3.5" fill="#4f8cff"/>
+<circle cx="291" cy="383" r="3.5" fill="#4f8cff"/>
+<text x="291" y="494" fill="#8a97b1" font-size="10" text-anchor="middle">25-11</text>
+<circle cx="344" cy="374" r="3.5" fill="#4f8cff"/>
+<circle cx="396" cy="366" r="3.5" fill="#4f8cff"/>
+<text x="396" y="494" fill="#8a97b1" font-size="10" text-anchor="middle">26-01</text>
+<circle cx="449" cy="356" r="3.5" fill="#4f8cff"/>
+<circle cx="502" cy="336" r="3.5" fill="#4f8cff"/>
+<text x="502" y="494" fill="#8a97b1" font-size="10" text-anchor="middle">26-03</text>
+<circle cx="555" cy="329" r="3.5" fill="#4f8cff"/>
+<circle cx="607" cy="319" r="3.5" fill="#4f8cff"/>
+<text x="607" y="494" fill="#8a97b1" font-size="10" text-anchor="middle">26-05</text>
+<circle cx="660" cy="310" r="3.5" fill="#4f8cff"/>
+<rect x="76" y="413" width="8" height="59" fill="#39c07a" opacity="0.35"/>
+<rect x="129" y="407" width="8" height="65" fill="#39c07a" opacity="0.35"/>
+<rect x="181" y="400" width="8" height="72" fill="#39c07a" opacity="0.35"/>
+<rect x="234" y="395" width="8" height="77" fill="#39c07a" opacity="0.35"/>
+<rect x="287" y="392" width="8" height="80" fill="#39c07a" opacity="0.35"/>
+<rect x="340" y="389" width="8" height="83" fill="#39c07a" opacity="0.35"/>
+<rect x="392" y="383" width="8" height="89" fill="#39c07a" opacity="0.35"/>
+<rect x="445" y="378" width="8" height="94" fill="#39c07a" opacity="0.35"/>
+<rect x="498" y="371" width="8" height="101" fill="#39c07a" opacity="0.35"/>
+<rect x="551" y="365" width="8" height="107" fill="#39c07a" opacity="0.35"/>
+<rect x="603" y="362" width="8" height="110" fill="#39c07a" opacity="0.35"/>
+<rect x="656" y="359" width="8" height="113" fill="#39c07a" opacity="0.35"/>
+<text x="678" y="264" fill="#4f8cff" font-size="12" text-anchor="end">— MRR   ▮ Active accts</text>
+<rect x="720" y="232" width="640" height="300" rx="12" fill="#1a2234"/>
+<text x="742" y="264" fill="#e8edf6" font-size="17" font-weight="600">Cohort Retention (% active by tenure month)</text>
+<text x="829" y="280" fill="#8a97b1" font-size="11" text-anchor="middle">M0</text>
+<text x="906" y="280" fill="#8a97b1" font-size="11" text-anchor="middle">M1</text>
+<text x="983" y="280" fill="#8a97b1" font-size="11" text-anchor="middle">M2</text>
+<text x="1060" y="280" fill="#8a97b1" font-size="11" text-anchor="middle">M3</text>
+<text x="1137" y="280" fill="#8a97b1" font-size="11" text-anchor="middle">M4</text>
+<text x="1214" y="280" fill="#8a97b1" font-size="11" text-anchor="middle">M5</text>
+<text x="1291" y="280" fill="#8a97b1" font-size="11" text-anchor="middle">M6</text>
+<text x="780" y="305" fill="#8a97b1" font-size="11" text-anchor="end">2025-11</text>
+<rect x="790" y="288" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="828" y="305" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">88</text>
+<rect x="867" y="288" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="905" y="305" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">84</text>
+<rect x="944" y="288" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="982" y="305" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">81</text>
+<rect x="1021" y="288" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1059" y="305" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">78</text>
+<rect x="1099" y="288" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1136" y="305" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">74</text>
+<rect x="1176" y="288" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1213" y="305" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">70</text>
+<rect x="1253" y="288" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1290" y="305" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">68</text>
+<text x="780" y="331" fill="#8a97b1" font-size="11" text-anchor="end">2025-12</text>
+<rect x="790" y="314" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="828" y="331" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">96</text>
+<rect x="867" y="314" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="905" y="331" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">91</text>
+<rect x="944" y="314" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="982" y="331" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">86</text>
+<rect x="1021" y="314" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1059" y="331" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">79</text>
+<rect x="1099" y="314" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1136" y="331" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">73</text>
+<rect x="1176" y="314" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1213" y="331" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">66</text>
+<rect x="1253" y="314" width="74" height="23" rx="3" fill="#8fb44a"/>
+<text x="1290" y="331" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">57</text>
+<text x="780" y="358" fill="#8a97b1" font-size="11" text-anchor="end">2026-01</text>
+<rect x="790" y="340" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="828" y="358" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">96</text>
+<rect x="867" y="340" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="905" y="358" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">88</text>
+<rect x="944" y="340" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="982" y="358" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">86</text>
+<rect x="1021" y="340" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="1059" y="358" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">81</text>
+<rect x="1099" y="340" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1136" y="358" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">72</text>
+<rect x="1176" y="340" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1213" y="358" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">69</text>
+<text x="780" y="384" fill="#8a97b1" font-size="11" text-anchor="end">2026-02</text>
+<rect x="790" y="367" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="828" y="384" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">93</text>
+<rect x="867" y="367" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="905" y="384" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">88</text>
+<rect x="944" y="367" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="982" y="384" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">82</text>
+<rect x="1021" y="367" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1059" y="384" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">79</text>
+<rect x="1099" y="367" width="74" height="23" rx="3" fill="#48a86a"/>
+<text x="1136" y="384" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">73</text>
+<text x="780" y="410" fill="#8a97b1" font-size="11" text-anchor="end">2026-03</text>
+<rect x="790" y="393" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="828" y="410" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">97</text>
+<rect x="867" y="393" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="905" y="410" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">90</text>
+<rect x="944" y="393" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="982" y="410" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">88</text>
+<rect x="1021" y="393" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="1059" y="410" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">84</text>
+<text x="780" y="436" fill="#8a97b1" font-size="11" text-anchor="end">2026-04</text>
+<rect x="790" y="419" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="828" y="436" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">92</text>
+<rect x="867" y="419" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="905" y="436" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">86</text>
+<rect x="944" y="419" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="982" y="436" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">80</text>
+<text x="780" y="463" fill="#8a97b1" font-size="11" text-anchor="end">2026-05</text>
+<rect x="790" y="446" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="828" y="463" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">94</text>
+<rect x="867" y="446" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="905" y="463" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">93</text>
+<text x="780" y="489" fill="#8a97b1" font-size="11" text-anchor="end">2026-06</text>
+<rect x="790" y="472" width="74" height="23" rx="3" fill="#2f8f5b"/>
+<text x="828" y="489" fill="#0f1523" font-size="10" font-weight="600" text-anchor="middle">88</text>
+<rect x="40" y="556" width="430" height="404" rx="12" fill="#1a2234"/>
+<text x="62" y="588" fill="#e8edf6" font-size="17" font-weight="600">Churn Rate by Signup Plan</text>
+<text x="62" y="610" fill="#8a97b1" font-size="12">Free plan churns 2× Enterprise — a clear expansion lever</text>
+<text x="80" y="668.0" fill="#e8edf6" font-size="13">Free</text>
+<rect x="170" y="654.0" width="317" height="22" rx="4" fill="#e5556b"/>
+<text x="495" y="671.0" fill="#e8edf6" font-size="13" font-weight="600">56%</text>
+<text x="80" y="734.0" fill="#e8edf6" font-size="13">Pro</text>
+<rect x="170" y="720.0" width="210" height="22" rx="4" fill="#f2b544"/>
+<text x="388" y="737.0" fill="#e8edf6" font-size="13" font-weight="600">37%</text>
+<text x="80" y="800.0" fill="#e8edf6" font-size="13">Business</text>
+<rect x="170" y="786.0" width="187" height="22" rx="4" fill="#39c07a"/>
+<text x="365" y="803.0" fill="#e8edf6" font-size="13" font-weight="600">33%</text>
+<text x="80" y="866.0" fill="#e8edf6" font-size="13">Enterprise</text>
+<rect x="170" y="852.0" width="153" height="22" rx="4" fill="#39c07a"/>
+<text x="331" y="869.0" fill="#e8edf6" font-size="13" font-weight="600">27%</text>
+<rect x="490" y="556" width="430" height="404" rx="12" fill="#1a2234"/>
+<text x="512" y="588" fill="#e8edf6" font-size="17" font-weight="600">Feature Breadth vs Churn</text>
+<text x="512" y="610" fill="#8a97b1" font-size="12">Adopting more features sharply lowers churn (the "power-feature" curve)</text>
+<line x1="540" y1="636" x2="870" y2="636" stroke="#2a3550"/>
+<line x1="540" y1="721" x2="870" y2="721" stroke="#2a3550"/>
+<line x1="540" y1="805" x2="870" y2="805" stroke="#2a3550"/>
+<line x1="540" y1="890" x2="870" y2="890" stroke="#2a3550"/>
+<polyline points="540,872 606,814 672,803 738,767 804,738 870,723" fill="none" stroke="#f2b544" stroke-width="3"/>
+<circle cx="540" cy="872" r="4" fill="#f2b544"/>
+<text x="540" y="862" fill="#e8edf6" font-size="11" text-anchor="middle">65%</text>
+<text x="540" y="912" fill="#8a97b1" font-size="11" text-anchor="middle">1</text>
+<circle cx="606" cy="814" r="4" fill="#f2b544"/>
+<text x="606" y="804" fill="#e8edf6" font-size="11" text-anchor="middle">49%</text>
+<text x="606" y="912" fill="#8a97b1" font-size="11" text-anchor="middle">2</text>
+<circle cx="672" cy="803" r="4" fill="#f2b544"/>
+<text x="672" y="793" fill="#e8edf6" font-size="11" text-anchor="middle">46%</text>
+<text x="672" y="912" fill="#8a97b1" font-size="11" text-anchor="middle">3</text>
+<circle cx="738" cy="767" r="4" fill="#f2b544"/>
+<text x="738" y="757" fill="#e8edf6" font-size="11" text-anchor="middle">36%</text>
+<text x="738" y="912" fill="#8a97b1" font-size="11" text-anchor="middle">4</text>
+<circle cx="804" cy="738" r="4" fill="#f2b544"/>
+<text x="804" y="728" fill="#e8edf6" font-size="11" text-anchor="middle">28%</text>
+<text x="804" y="912" fill="#8a97b1" font-size="11" text-anchor="middle">5</text>
+<circle cx="870" cy="723" r="4" fill="#f2b544"/>
+<text x="870" y="713" fill="#e8edf6" font-size="11" text-anchor="middle">24%</text>
+<text x="870" y="912" fill="#8a97b1" font-size="11" text-anchor="middle">6</text>
+<text x="705" y="946" fill="#8a97b1" font-size="11" text-anchor="middle"># of features adopted</text>
+<rect x="940" y="556" width="420" height="404" rx="12" fill="#1a2234"/>
+<text x="962" y="588" fill="#e8edf6" font-size="17" font-weight="600">Feature Usage Mix</text>
+<text x="962" y="610" fill="#8a97b1" font-size="12">Total product events by feature</text>
+<text x="970" y="666.0" fill="#e8edf6" font-size="12">Reports</text>
+<rect x="1070" y="652.0" width="260" height="20" rx="4" fill="#4f8cff"/>
+<text x="1336" y="667.0" fill="#8a97b1" font-size="11">113K</text>
+<text x="970" y="710.0" fill="#e8edf6" font-size="12">Automations</text>
+<rect x="1070" y="696.0" width="258" height="20" rx="4" fill="#39c07a"/>
+<text x="1334" y="711.0" fill="#8a97b1" font-size="11">112K</text>
+<text x="970" y="754.0" fill="#e8edf6" font-size="12">Dashboards</text>
+<rect x="1070" y="740.0" width="252" height="20" rx="4" fill="#f2b544"/>
+<text x="1328" y="755.0" fill="#8a97b1" font-size="11">109K</text>
+<text x="970" y="798.0" fill="#e8edf6" font-size="12">Integrations</text>
+<rect x="1070" y="784.0" width="250" height="20" rx="4" fill="#a06bff"/>
+<text x="1326" y="799.0" fill="#8a97b1" font-size="11">108K</text>
+<text x="970" y="842.0" fill="#e8edf6" font-size="12">Projects</text>
+<rect x="1070" y="828.0" width="249" height="20" rx="4" fill="#ff8f5a"/>
+<text x="1325" y="843.0" fill="#8a97b1" font-size="11">108K</text>
+<text x="970" y="886.0" fill="#e8edf6" font-size="12">Tasks</text>
+<rect x="1070" y="872.0" width="236" height="20" rx="4" fill="#4fd0d9"/>
+<text x="1312" y="887.0" fill="#8a97b1" font-size="11">102K</text>
+</svg>

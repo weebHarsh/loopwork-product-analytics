@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.tmp
+.~lock*
+# personal prep docs — regenerable via build_*.js, not part of the public artifact
+Product_Analyst_Learning_Roadmap.docx
+Product_Analyst_Learning_Roadmap.pdf
+Loopwork_Project_Kit_and_Build_Guide.docx
+Loopwork_Project_Kit_and_Build_Guide.pdf

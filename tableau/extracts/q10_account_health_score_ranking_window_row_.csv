@@ -1,0 +1,101 @@
+account_id,account_name,plan_at_signup,mrr,active_users,total_events,avg_csat,health_quartile
+10258,Gutierrez-Lopez,Enterprise,646.00,1,43,3.8,1
+10817,Cole Group,Enterprise,532.00,2,26,3.5,1
+11014,"Stark, Schroeder and Mathis",Enterprise,532.00,2,46,3.0,1
+10608,Huang-Foster,Enterprise,494.00,1,24,4.3,1
+10240,Jones and Sons,Business,462.00,2,63,3.4,1
+10274,Monroe-Carpenter,Enterprise,380.00,1,61,3.5,1
+10309,Smith-Grimes,Enterprise,380.00,1,49,3.7,1
+10951,Blake Group,Enterprise,380.00,1,44,4.0,1
+10603,Lee-Wright,Enterprise,342.00,1,39,4.0,1
+11441,Fox Group,Enterprise,304.00,2,65,1.0,1
+11292,"Parks, Johnson and Love",Enterprise,266.00,1,25,3.0,1
+10245,Navarro-Munoz,Enterprise,266.00,1,20,3.2,1
+10741,Jacobson Inc,Business,266.00,1,31,3.3,1
+11214,Gutierrez-Hawkins,Enterprise,266.00,2,26,3.5,1
+10947,Oconnor PLC,Enterprise,266.00,1,9,4.3,1
+11298,"Wilson, Smith and Cortez",Enterprise,266.00,3,75,1.0,1
+10057,"Johnston, Sanchez and Kennedy",Enterprise,266.00,1,34,3.4,1
+10580,"Cook, Wells and Bryant",Business,242.00,1,36,3.4,1
+10823,Rose-Fowler,Enterprise,228.00,1,13,3.0,1
+11063,Armstrong-Young,Enterprise,228.00,4,108,1.0,1
+11217,"Powers, Clements and Cox",Business,220.00,2,26,2.5,1
+10095,Harris-Walters,Business,198.00,1,55,3.0,1
+10106,"Wright, Garcia and Deleon",Business,198.00,1,49,2.6,1
+11047,Williams PLC,Enterprise,190.00,2,87,2.5,1
+10859,"Martinez, Cline and Wright",Enterprise,190.00,1,9,3.0,1
+10232,"Clark, Guerrero and Moore",Enterprise,190.00,2,38,1.0,1
+11009,Weaver-Thompson,Business,176.00,3,49,3.0,1
+10340,Garcia-Jennings,Business,176.00,1,56,3.6,1
+10284,Garcia-Lozano,Enterprise,152.00,1,45,3.3,1
+10037,"Baker, Mason and White",Pro,152.00,1,33,3.8,1
+10971,Foster-Williams,Business,132.00,2,31,4.0,1
+11135,Ruiz Ltd,Business,132.00,2,44,3.0,1
+10788,"Clark, Salinas and Guerra",Business,132.00,2,69,3.0,1
+10524,Gonzalez-Taylor,Business,132.00,1,57,3.6,1
+10124,Scott Ltd,Business,132.00,3,45,3.3,1
+11428,Woods LLC,Business,132.00,1,50,4.0,1
+10913,Hunter-Fuller,Enterprise,114.00,1,43,3.0,1
+10300,"Thomas, Murray and King",Pro,114.00,1,40,4.0,1
+10836,Lee Group,Enterprise,114.00,1,24,3.0,1
+10885,Wheeler PLC,Enterprise,114.00,1,67,2.5,1
+10842,Cunningham-Barton,Enterprise,114.00,1,69,2.0,1
+10704,Sanders and Sons,Business,110.00,1,22,4.6,1
+10369,Edwards-Scott,Business,110.00,1,81,2.3,1
+10918,"Walters, Davenport and Becker",Pro,108.00,2,26,3.5,1
+10895,"Hernandez, Jenkins and Parks",Pro,96.00,2,30,2.8,1
+10401,Thompson-James,Pro,96.00,1,42,3.7,1
+10043,Allen-Allen,Pro,88.00,1,49,4.0,1
+11293,Miller Inc,Business,88.00,1,23,2.0,1
+11405,Harris Ltd,Pro,84.00,1,19,2.5,1
+10579,"Morales, Williams and Williams",Pro,84.00,1,66,3.8,1
+10551,"Fowler, Jimenez and Burton",Pro,84.00,1,46,3.8,1
+10050,"Brooks, Lam and Hayes",Pro,84.00,1,27,3.7,1
+10505,Morrison-Short,Enterprise,76.00,1,19,3.4,1
+11082,Powell-Montgomery,Enterprise,76.00,1,21,2.0,1
+10074,Novak PLC,Enterprise,76.00,1,26,3.0,1
+11097,Wright Group,Enterprise,76.00,1,30,4.5,1
+10312,Robinson-Lee,Enterprise,76.00,2,77,2.5,1
+11077,Hernandez PLC,Enterprise,76.00,1,18,4.0,1
+10388,Bennett Group,Enterprise,76.00,1,80,2.2,1
+10720,Landry Ltd,Business,66.00,1,11,2.8,1
+10439,King-York,Business,66.00,1,52,3.8,1
+11225,"Newton, Ortiz and King",Business,66.00,1,35,2.0,1
+10601,Payne-Lowe,Pro,66.00,1,53,3.5,1
+10538,Owens-Holmes,Pro,66.00,1,69,3.3,1
+10117,Rasmussen LLC,Business,66.00,2,34,3.9,1
+11143,Welch-Thompson,Business,66.00,2,23,2.3,1
+10014,Williams and Sons,Pro,60.00,2,40,3.8,1
+10447,Bean LLC,Pro,60.00,1,12,3.5,1
+11025,"Walker, Cunningham and Zuniga",Pro,60.00,1,41,4.0,1
+11136,"Carpenter, Oliver and Kennedy",Pro,60.00,1,14,3.0,1
+10466,Davis-Lozano,Pro,60.00,1,24,3.6,1
+10753,Peterson PLC,Pro,60.00,2,20,4.7,1
+10329,Herman-Walker,Free,60.00,1,54,3.0,1
+10387,Davis PLC,Pro,60.00,1,13,2.8,1
+10334,Price LLC,Pro,60.00,1,21,3.4,1
+11326,Hampton-Tucker,Pro,60.00,1,10,2.0,1
+11215,Petersen PLC,Pro,48.00,2,21,2.7,1
+11236,"Andrade, Gordon and Cruz",Pro,48.00,1,26,3.0,1
+10469,Hughes Inc,Pro,48.00,2,42,3.8,1
+10870,Adams-Clayton,Pro,48.00,1,32,3.8,1
+10436,Ortiz-Morgan,Free,48.00,1,53,3.9,1
+11429,Shannon LLC,Pro,48.00,1,21,4.0,1
+11187,"Adams, Quinn and Watson",Pro,48.00,1,50,2.7,1
+10645,"Carrillo, Vaughn and Fowler",Pro,48.00,1,17,3.6,1
+10998,"Robinson, Huang and Osborne",Business,44.00,1,27,2.7,1
+10283,"Sanford, Rivera and Garcia",Business,44.00,1,21,3.3,1
+10932,"Craig, Wilson and Yang",Business,44.00,2,57,2.8,1
+10435,Cox LLC,Business,44.00,1,15,2.0,1
+11397,"Mann, Martin and Oconnell",Business,44.00,1,19,4.0,1
+10330,Reid Group,Business,44.00,1,45,4.2,1
+10075,"Daniels, Adkins and Brown",Business,44.00,1,28,3.7,1
+10643,"Young, Contreras and Marshall",Pro,38.00,2,92,2.3,1
+10223,Wilson-Jones,Business,38.00,1,41,3.3,1
+11240,"Tanner, Hunt and Cameron",Enterprise,38.00,1,75,3.0,1
+10017,"Flowers, Martin and Kelly",Free,36.00,1,47,4.0,1
+10750,"Rivera, Campos and Taylor",Pro,36.00,2,30,3.0,1
+10640,Young-Molina,Pro,36.00,2,36,3.1,1
+10174,Ramirez-Bean,Pro,36.00,3,53,3.0,1
+11475,Page-Jacobs,Pro,36.00,1,9,4.0,1
+10462,"Taylor, Wright and Davidson",Pro,36.00,1,45,4.0,1

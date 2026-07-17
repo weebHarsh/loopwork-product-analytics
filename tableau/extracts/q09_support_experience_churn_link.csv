@@ -1,0 +1,4 @@
+csat_band,accounts,avg_tickets,churn_rate_pct
+High CSAT (4+),376,2.9,43.4
+Low CSAT (<3),236,3.1,41.9
+Mid CSAT (3-4),544,5.7,32.5

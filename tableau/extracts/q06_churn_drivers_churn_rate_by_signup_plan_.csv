@@ -1,0 +1,32 @@
+plan_at_signup,company_size,activation,accounts,churned,churn_rate_pct
+Business,1-10,Not activated,10,7,70.0
+Free,1-10,Not activated,42,28,66.7
+Business,11-50,Not activated,3,2,66.7
+Free,11-50,Activated,165,101,61.2
+Enterprise,1-10,Not activated,5,3,60.0
+Free,1-10,Activated,184,110,59.8
+Free,201-1000,Activated,30,17,56.7
+Pro,1-10,Not activated,18,10,55.6
+Business,1-10,Activated,71,35,49.3
+Pro,1-10,Activated,144,69,47.9
+Free,1000+,Activated,13,6,46.2
+Enterprise,1-10,Activated,40,18,45.0
+Free,51-200,Activated,98,40,40.8
+Pro,11-50,Activated,128,48,37.5
+Pro,11-50,Not activated,3,1,33.3
+Business,11-50,Activated,85,28,32.9
+Enterprise,11-50,Activated,54,17,31.5
+Business,1000+,Activated,18,5,27.8
+Pro,201-1000,Activated,50,13,26.0
+Pro,51-200,Activated,87,22,25.3
+Pro,1000+,Activated,21,5,23.8
+Business,51-200,Activated,76,16,21.1
+Enterprise,201-1000,Activated,30,6,20.0
+Business,201-1000,Activated,42,8,19.0
+Free,11-50,Not activated,6,1,16.7
+Enterprise,51-200,Activated,53,8,15.1
+Enterprise,1000+,Activated,19,2,10.5
+Enterprise,11-50,Not activated,2,0,0.0
+Business,201-1000,Not activated,1,0,0.0
+Business,51-200,Not activated,1,0,0.0
+Free,201-1000,Not activated,1,0,0.0
